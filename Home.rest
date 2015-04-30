@@ -16,3 +16,10 @@ Ideally, every piece of information about Adama should be in one of these places
 .. _repository at github: https://github.com/Arabidopsis-Information-Portal/adama
 .. _issues at github: https://github.com/Arabidopsis-Information-Portal/adama/issues
 .. _wiki at github: https://github.com/Arabidopsis-Information-Portal/adama/wiki
+
+---
+
+- Communication protocol between Adama and workers
+- `Foo`_
+
+.. _Foo: #workers-protocol
