@@ -19,4 +19,7 @@ Ideally, every piece of information about Adama should be in one of these places
 
 -----
 
+For developers
+==============
+
 - `Communication protocol between Adama and workers <Workers-Protocol>`_
