@@ -19,7 +19,4 @@ Ideally, every piece of information about Adama should be in one of these places
 
 ---
 
-- Communication protocol between Adama and workers
-- `Foo`_
-
-.. _Foo: Workers-Protocol
+- `Communication protocol between Adama and workers <Workers-Protocol>`_
