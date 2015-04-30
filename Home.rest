@@ -17,6 +17,6 @@ Ideally, every piece of information about Adama should be in one of these places
 .. _issues at github: https://github.com/Arabidopsis-Information-Portal/adama/issues
 .. _wiki at github: https://github.com/Arabidopsis-Information-Portal/adama/wiki
 
----
+-----
 
 - `Communication protocol between Adama and workers <Workers-Protocol>`_
