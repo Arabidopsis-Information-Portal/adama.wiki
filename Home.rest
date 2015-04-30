@@ -6,10 +6,13 @@ This wiki contains unstructured documentation on Adama.  It is meant as an easy 
 
 Ideally, every piece of information about Adama should be in one of these places:
 
-- repository at github: all code and assets
-- issues at github: all management of issues and milestones
-- wiki at github: preliminary docs and specs
-- adama at Read The Docs: all final documentation
+- `repository at github`_: all code and assets
+- `issues at github`_: all management of issues and milestones
+- `wiki at github`_: preliminary docs and specs
+- `Adama at Read The Docs`_: all final documentation
 
 
 .. _Adama at Read The Docs: http://adama.readthedocs.org/en/latest/
+.. _repository at github: https://github.com/Arabidopsis-Information-Portal/adama
+.. _issues at github: https://github.com/Arabidopsis-Information-Portal/adama/issues
+.. _wiki at github: https://github.com/Arabidopsis-Information-Portal/adama/wiki
