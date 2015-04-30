@@ -1,3 +1,12 @@
-====
+****************
 Workers Protocol
-====
+****************
+
+A *worker* is a Docker container that wraps the user's code.  Its task is to handle the communication with the master app (a WSGI web app) and to pass the proper parameters to the user's function.  Worker code is in ``adama/containers/$LANGUAGE``.
+
+There are three types of workers, corresponding to the types of microservices ``query``, ``generic``, and ``map-filter``:
+
+- ``QueryWorker``
+- ``GenericWorker``
+- ``ProcessWorker`` (*process* is a legacy name for *map-filter*)
+
