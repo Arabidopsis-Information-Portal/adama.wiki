@@ -5,6 +5,7 @@ Welcome to the Adama wiki!
 This wiki contains unstructured documentation on Adama.  It is meant as an easy and quick place to dump pieces of information. Once the pieces become stable and readable by a wider audience, we move them to the one-stop-shop for documentation: `Adama at Read The Docs`_.  
 
 Ideally, every piece of information about Adama should be in one of these places:
+
 - repository at github: all code and assets
 - issues at github: all management of issues and milestones
 - wiki at github: preliminary docs and specs
