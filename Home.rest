@@ -23,4 +23,4 @@ For developers
 ==============
 
 - `Communication protocol between Adama and workers <Workers-Protocol>`_
-- `Restarting Adama`_
+- `Restarting Adama <Restarting-Adama>`_
