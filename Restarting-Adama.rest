@@ -2,3 +2,32 @@ These are instructions to restart the Adama service at ``adama-dev.tacc.utexas.e
 
 Logging In
 ==========
+
+Log in the VM ``adama-dev.tacc.utexas.edu`` with your TACC username from the internal network.  The VM is an Ubuntu 14.04.  ``root`` permissions are needed to restart the services, use ``sudo``, or open a root shell with ``sudo bash``.
+
+Restarting the web app
+======================
+
+In most cases, when Pingdom reports that Adama is down, is just the web app (a ``wsgi`` app via ``uwsgi`` and ``nginx``) that stopped responding.  Usually the workers are fine.
+
+Restart the web app for Adama with:
+
+    # restart-adama.py
+
+This command is just a wrapper for ``supervisor``, which uses ``stop`` and ``start`` rather than ``restart`` (the latter sometimes fails because of not giving enough time for ``uwsgi`` workers to die).
+
+Restarting the workers
+======================
+
+Check that the workers are running with:
+
+    # docker ps
+    # docker ps | wc -l   (for checking total number of workers)
+
+Currently, there is no tool for easy fine grained restarting of individual services (coming in the near future), but there hasn't been a situation where only a subset of workers crashed.  It's usually all or nothing.
+
+Restart the workers with:
+
+    # restart-workers.py
+
+This may take a couple of minutes to finish.  It reports progress.
