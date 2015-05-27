@@ -10,7 +10,7 @@ Restarting the web app
 
 In most cases, when Pingdom reports that Adama is down, is just the web app (a ``wsgi`` app via ``uwsgi`` and ``nginx``) that stopped responding.  Usually the workers are fine.
 
-Restart the web app for Adama with:
+Restart the web app for Adama with::
 
     # restart-adama.py
 
@@ -19,14 +19,14 @@ This command is just a wrapper for ``supervisor``, which uses ``stop`` and ``sta
 Restarting the workers
 ======================
 
-Check that the workers are running with:
+Check that the workers are running with::
 
     # docker ps
     # docker ps | wc -l   (for checking total number of workers)
 
 Currently, there is no tool for easy fine grained restarting of individual services (coming in the near future), but there hasn't been a situation where only a subset of workers crashed.  It's usually all or nothing.
 
-Restart the workers with:
+Restart the workers with::
 
     # restart-workers.py
 
