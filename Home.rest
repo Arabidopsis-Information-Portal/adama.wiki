@@ -24,3 +24,4 @@ For developers
 
 - `Communication protocol between Adama and workers <Workers-Protocol>`_
 - `Restarting Adama <Restarting-Adama>`_
+- `Backing Up Adama <Backing-Up>`_
