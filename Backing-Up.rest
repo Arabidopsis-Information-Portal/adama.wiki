@@ -1,0 +1,18 @@
+Adama's state is kept in two places:
+
+* *Database*: A Redis database, containing several stores:
+   - services and namespaces
+   - user's permissions
+   - stats store
+   - provenance store (keeps temporary information for dynamic provenance)
+
+* *Code*: The actual user's code for the adapters.
+
+The script `$ADAMA/bin/backup.py` creates a tarball `~/backup-<timestamp>.bz2`.  
+The script is currently run daily.  Change frequency, if necessary, in Ansible playbook (role `adama_server`).
+
+To restore from a tarball:
+
+* Unpack tarball in a directory
+* Run the function `adama.command.tools.restore_adapters(<directory>)`
+
