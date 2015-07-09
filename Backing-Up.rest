@@ -2,10 +2,10 @@ Adama's state is kept in two places:
 
 * *Database*: A Redis database, containing several stores:
 
-   - services and namespaces
-   - user's permissions
-   - stats store
-   - provenance store (keeps temporary information for dynamic provenance)
+  - services and namespaces
+  - user's permissions
+  - stats store
+  - provenance store (keeps temporary information for dynamic provenance)
 
 * *Code*: The actual user's code for the adapters.
 
