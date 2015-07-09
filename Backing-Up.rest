@@ -1,6 +1,7 @@
 Adama's state is kept in two places:
 
 * *Database*: A Redis database, containing several stores:
+
    - services and namespaces
    - user's permissions
    - stats store
