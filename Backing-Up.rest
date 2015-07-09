@@ -8,7 +8,11 @@ Adama's state is kept in two places:
 
 * *Code*: The actual user's code for the adapters.
 
-The script `$ADAMA/bin/backup.py` creates a tarball `~/backup-<timestamp>.bz2`.  
+The script `$ADAMA/bin/backup.py` creates a tarball `~/backup-<timestamp>.bz2`.  The tarball is sent to two places:
+
+- `adama-dev.tacc.utexas.edu/root`
+- In Ranch_, `<wmoreira>/adama`
+
 The script is currently run daily.  Change frequency, if necessary, in Ansible playbook (role `adama_server`).
 
 To restore from a tarball:
@@ -16,3 +20,4 @@ To restore from a tarball:
 * Unpack tarball in a directory
 * Run the function `adama.command.tools.restore_adapters(<directory>)`
 
+.. _Ranch: https://portal.tacc.utexas.edu/user-guides/ranch
