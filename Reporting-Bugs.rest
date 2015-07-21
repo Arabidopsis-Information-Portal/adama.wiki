@@ -6,4 +6,4 @@ When you find an issue with Adama, please make sure to include this information 
 
 - If the issue appears when registering services, please include any information as before, but also include the git repository that you are using for the service.
 
-.. _issues page:: https://github.com/Arabidopsis-Information-Portal/adama/issues
+.. _issues page: https://github.com/Arabidopsis-Information-Portal/adama/issues
