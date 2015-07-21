@@ -19,6 +19,10 @@ Ideally, every piece of information about Adama should be in one of these places
 
 -----
 
+- `Reporting bugs in Adama <Reporting-Bugs>`_
+
+-----
+
 For developers
 ==============
 
